@@ -1,0 +1,127 @@
+{
+ "id": "b82e8ffbed43",
+ "created_at": "2026-12-29T06:31:10+07:00",
+ "language": "en",
+ "provider": "mock",
+ "models": {
+  "vision": "mock",
+  "text": "mock"
+ },
+ "doc_type": "immigration_90day_receipt",
+ "doc_type_label": "90-day notification receipt (TM.47)",
+ "title_th": "ใบรับแจ้งการพักอาศัยของคนต่างด้าวในราชอาณาจักรเกินกว่าสามเดือน (ตม.47)",
+ "issuer": "Immigration Bureau, Division 1 (Chaeng Watthana)",
+ "language_mix": "th",
+ "confidence": 0.93,
+ "summary": "This is the Immigration Bureau receipt confirming that your 90-day residence notification (TM.47) was filed on 15 October 2026 (B.E. 2569). Your next notification is due on 13 January 2027 (B.E. 2570). The receipt notes that the next report may be filed from 15 days before to 7 days after the due date — so the filing window opens on 29 December 2026.",
+ "key_points": [
+  "TM.47 90-day residence notification receipt issued by Immigration Bureau, Division 1.",
+  "Filed on 15 October 2026 (B.E. 2569); next report due 13 January 2027 (B.E. 2570).",
+  "Next report window: 15 days before to 7 days after the due date.",
+  "Holder MR. YUNG JO, passport M12345678, receipt no. ตม.47/69-045123."
+ ],
+ "risk_level": "action_soon",
+ "risk_reason": "The next deadline is 2027-01-13 — 15 day(s) from today.",
+ "actions": [
+  {
+   "action": "File the next 90-day notification (TM.47)",
+   "due_date": "2027-01-13",
+   "days_left": 15,
+   "urgency": "planned",
+   "where": "Immigration Bureau e-service online, or Immigration Division 1, Chaeng Watthana",
+   "bring": [
+    "Passport",
+    "This TM.47 receipt",
+    "TM.6 arrival card (if you kept it)",
+    "TM.30 residence notification receipt or lease"
+   ],
+   "if_missed": "A late 90-day report can be fined; filing within the 7-day grace window after the due date is normally accepted."
+  },
+  {
+   "action": "Keep this receipt inside your passport until the next report",
+   "due_date": null,
+   "days_left": null,
+   "urgency": "none",
+   "where": null,
+   "bring": [],
+   "if_missed": "You may be asked to show it at the airport or at your next extension."
+  }
+ ],
+ "dates": [
+  {
+   "raw": "15 ตุลาคม 2569",
+   "ce": "2026-10-15",
+   "meaning": "issue",
+   "source": "word_month",
+   "is_be": true,
+   "be_year": 2569,
+   "original_ce_claim": null,
+   "corrected": false,
+   "note": "Printed in the Buddhist Era (B.E. 2569) and converted to 2026-10-15."
+  },
+  {
+   "raw": "13 มกราคม 2570",
+   "ce": "2027-01-13",
+   "meaning": "due",
+   "source": "word_month",
+   "is_be": true,
+   "be_year": 2570,
+   "original_ce_claim": null,
+   "corrected": false,
+   "note": "Printed in the Buddhist Era (B.E. 2570) and converted to 2027-01-13."
+  }
+ ],
+ "money": [],
+ "fields": {
+  "holder_or_recipient": "MR. YUNG JO",
+  "id_number": "M12345678",
+  "reference_number": "ตม.47/69-045123",
+  "address": "123/45 Soi Sukhumvit 71, Khlong Tan Nuea, Watthana, Bangkok 10110",
+  "issue_date_raw": "15 ตุลาคม 2569",
+  "due_date_raw": "13 มกราคม 2570",
+  "valid_until_raw": null,
+  "period_start_raw": null,
+  "period_end_raw": null,
+  "total_raw": null
+ },
+ "transcription": "สำนักงานตรวจคนเข้าเมือง\nกองบังคับการตรวจคนเข้าเมือง 1\nใบรับแจ้งการพักอาศัยของคนต่างด้าวในราชอาณาจักรเกินกว่าสามเดือน (ตม.47)\nได้รับแจ้งการพักอาศัยของคนต่างด้าว ตามมาตรา 37(5) แห่งพระราชบัญญัติคนเข้าเมือง พ.ศ. 2522\nชื่อผู้แจ้ง: MR. YUNG JO\nเลขที่หนังสือเดินทาง: M12345678\nสัญชาติ: KOREA\nที่อยู่: 123/45 ซอยสุขุมวิท 71 แขวงคลองตันเหนือ เขตวัฒนา กรุงเทพมหานคร 10110\nวันที่แจ้ง: 15 ตุลาคม 2569\nครบกำหนดแจ้งครั้งต่อไป: 13 มกราคม 2570\nเลขที่รับแจ้ง: ตม.47/69-045123\nหมายเหตุ: ต้องแจ้งครั้งต่อไปภายใน 15 วันก่อนหรือ 7 วันหลังวันครบกำหนด",
+ "uncertainty": [],
+ "verification": {
+  "ran": true,
+  "model": "mock-verifier",
+  "agree": true,
+  "confidence": 0.95,
+  "corrections": [],
+  "missing": [],
+  "notes": [
+   "The receipt number and passport number match the printed text.",
+   "Next report date reads 13 มกราคม 2570 = 13 January 2027."
+  ]
+ },
+ "rule_check": {
+  "status": "skipped_no_key",
+  "query": "Thailand 90-day notification of residence TM.47 next report due window online Immigration Bureau",
+  "sources": [],
+  "notes": [],
+  "static_notes": [
+   "This is the receipt for your TM.47 90-day residence notification. The next report is due on the date printed on the slip; the Immigration Bureau's online portal usually accepts a report from 15 days before up to 7 days after that date.",
+   "Reports are normally filed online through the Immigration Bureau e-service, by post, or in person at the office that covers your address.",
+   "Keep this slip in your passport — carry it with the passport at the airport and at your next extension.",
+   "Immigration rules and fees change: confirm on the official Immigration Bureau page before you rely on a date."
+  ],
+  "error": null
+ },
+ "usage": {
+  "calls": 0,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "estimated_cost_usd": null
+ },
+ "next_due": "2027-01-13",
+ "next_due_days": 15,
+ "warnings": [
+  "mock_mode"
+ ],
+ "today": "2026-12-29",
+ "image_sha256": "0fc4be08794e48f94c2bc2fc7571137bc7c11fd803207208fddfca5b8ed32add"
+}

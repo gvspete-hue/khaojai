@@ -1,0 +1,162 @@
+{
+ "id": "9b3bb8a36b21",
+ "created_at": "2026-12-29T06:31:10+07:00",
+ "language": "ko",
+ "provider": "mock",
+ "models": {
+  "vision": "mock",
+  "text": "mock"
+ },
+ "doc_type": "school_invoice",
+ "doc_type_label": "학교 학비 고지서",
+ "title_th": "ใบแจ้งหนี้ค่าธรรมเนียมการศึกษา",
+ "issuer": "Siam Horizon International School (demo school)",
+ "language_mix": "mixed",
+ "confidence": 0.9,
+ "summary": "시암 호라이즌 국제학교(데모)가 학생 ARA JO(Year 4) 학부모에게 보낸 2학기 학비 고지서입니다. 학비 92,000.00밧 + 스쿨버스 12,500.00밧, 합계 104,500.00밧이며 납부 기한은 2027년 1월 8일(불기 2570년)입니다. 고지서에 적힌 계좌로 송금하면 됩니다.",
+ "key_points": [
+  "고지서 SHIS-2027-0148, 발행일 2026년 12월 18일(불기 2569).",
+  "학생 ARA JO(Year 4), 학부모 MR. YUNG JO.",
+  "학비 92,000.00밧 + 스쿨버스 12,500.00밧 = 104,500.00밧.",
+  "납부 기한 2027년 1월 8일(불기 2570), 방콕은행 123-456-7890 계좌로 송금."
+ ],
+ "risk_level": "action_soon",
+ "risk_reason": "다음 기한은 2027-01-08 — 오늘부터 10일 남았습니다.",
+ "actions": [
+  {
+   "action": "2학기 학비·버스비 계좌이체로 납부하기",
+   "due_date": "2027-01-08",
+   "days_left": 10,
+   "urgency": "action_soon",
+   "where": "시암 호라이즌 국제학교 방콕은행 123-456-7890 계좌",
+   "bring": [
+    "이 고지서 — 참조번호 SHIS-2027-0148",
+    "학교 재무실에 보낼 이체 영수증"
+   ],
+   "if_missed": "학교 재무실에 연락하세요. 납부가 늦어지면 학기 자리나 버스 좌석이 밀릴 수 있습니다."
+  },
+  {
+   "action": "학교 재무실에서 영수증(ใบเสร็จ) 받기",
+   "due_date": null,
+   "days_left": null,
+   "urgency": "none",
+   "where": "학교 재무실",
+   "bring": [
+    "이체 영수증"
+   ],
+   "if_missed": null
+  }
+ ],
+ "dates": [
+  {
+   "raw": "18 ธันวาคม 2569",
+   "ce": "2026-12-18",
+   "meaning": "issue",
+   "source": "word_month",
+   "is_be": true,
+   "be_year": 2569,
+   "original_ce_claim": null,
+   "corrected": false,
+   "note": "불기(B.E. 2569)로 인쇄되어 있어 서기 2026-12-18로 변환했습니다."
+  },
+  {
+   "raw": "8 มกราคม 2570",
+   "ce": "2027-01-08",
+   "meaning": "due",
+   "source": "word_month",
+   "is_be": true,
+   "be_year": 2570,
+   "original_ce_claim": null,
+   "corrected": false,
+   "note": "불기(B.E. 2570)로 인쇄되어 있어 서기 2027-01-08로 변환했습니다."
+  }
+ ],
+ "money": [
+  {
+   "label": "Term 2 tuition (Jan–Apr 2027)",
+   "amount_thb": 92000.0,
+   "raw": "92,000.00 THB"
+  },
+  {
+   "label": "School bus service",
+   "amount_thb": 12500.0,
+   "raw": "12,500.00 THB"
+  },
+  {
+   "label": "Total due",
+   "amount_thb": 104500.0,
+   "raw": "104,500.00 THB"
+  }
+ ],
+ "fields": {
+  "holder_or_recipient": "ARA JO",
+  "id_number": "SHIS-2027-0148",
+  "reference_number": "SHIS-2027-0148",
+  "address": null,
+  "issue_date_raw": "18 ธันวาคม 2569",
+  "due_date_raw": "8 มกราคม 2570",
+  "valid_until_raw": null,
+  "period_start_raw": null,
+  "period_end_raw": null,
+  "total_raw": "104,500.00 THB"
+ },
+ "transcription": "SIAM HORIZON INTERNATIONAL SCHOOL (SAMPLE)\nINVOICE / ใบแจ้งหนี้ค่าธรรมเนียมการศึกษา\nInvoice No.: SHIS-2027-0148\nIssue date: 18 ธันวาคม 2569\nDue date: 8 มกราคม 2570\nStudent: ARA JO    Grade: Year 4\nParent: MR. YUNG JO\nTerm 2 Tuition (Jan-Apr 2027): 92,000.00 THB\nSchool bus service: 12,500.00 THB\nTOTAL DUE: 104,500.00 THB\nPlease pay by bank transfer to: Siam Horizon International School, Bangkok Bank, Acc 123-456-7890",
+ "uncertainty": [
+  {
+   "field": "verification.corrections",
+   "issue": "검증 단계가 첫 판독과 다른 부분을 찾아 2건을 정정했습니다.",
+   "severity": "info"
+  }
+ ],
+ "verification": {
+  "ran": true,
+  "model": "mock-verifier",
+  "agree": false,
+  "confidence": 0.9,
+  "corrections": [
+   {
+    "path": "fields.total_raw",
+    "extracted": "104,000.00 THB",
+    "correct": "104,500.00 THB",
+    "reason": "92,000.00 + 12,500.00 = 104,500.00, and the TOTAL DUE line reads 104,500.00 THB.",
+    "applied": true
+   },
+   {
+    "path": "money.2.amount_thb",
+    "extracted": 104000.0,
+    "correct": 104500.0,
+    "reason": "The total due is 104,500.00 THB.",
+    "applied": true
+   }
+  ],
+  "missing": [],
+  "notes": [
+   "첫 판독에서 합계를 잘못 읽어 104,500.00밧으로 정정했습니다."
+  ]
+ },
+ "rule_check": {
+  "status": "skipped_no_key",
+  "query": "international school tuition invoice payment due date receipt Thailand",
+  "sources": [],
+  "notes": [],
+  "static_notes": [
+   "고지서에는 학생 이름, 학기, 금액, 납부 기한이 적혀 있습니다. 메시지로 받은 계좌가 아니라 고지서에 적힌 계좌로 내고 이체 영수증을 보관하세요.",
+   "비자·세무 서류에 필요할 수 있으니 학교 재무실에서 영수증(ใบเสร็จ)을 받아 두세요."
+  ],
+  "error": null
+ },
+ "usage": {
+  "calls": 0,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "estimated_cost_usd": null
+ },
+ "next_due": "2027-01-08",
+ "next_due_days": 10,
+ "warnings": [
+  "mock_mode",
+  "corrections_applied:2"
+ ],
+ "today": "2026-12-29",
+ "image_sha256": "3465f32fb0bd7b7cdfea48817cbd276f5243bb5a731e5bfddf9472ad15cbc0ca"
+}

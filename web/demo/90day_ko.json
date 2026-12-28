@@ -1,0 +1,127 @@
+{
+ "id": "006ae68c56c1",
+ "created_at": "2026-12-29T06:31:10+07:00",
+ "language": "ko",
+ "provider": "mock",
+ "models": {
+  "vision": "mock",
+  "text": "mock"
+ },
+ "doc_type": "immigration_90day_receipt",
+ "doc_type_label": "90일 체류신고 영수증 (ตม.47)",
+ "title_th": "ใบรับแจ้งการพักอาศัยของคนต่างด้าวในราชอาณาจักรเกินกว่าสามเดือน (ตม.47)",
+ "issuer": "Immigration Bureau, Division 1 (Chaeng Watthana)",
+ "language_mix": "th",
+ "confidence": 0.93,
+ "summary": "이민국이 2026년 10월 15일(불기 2569년) 접수한 90일 체류신고(ตม.47) 영수증입니다. 다음 신고 기한은 2027년 1월 13일(불기 2570년)이고, 영수증에는 기한 기준 15일 전부터 7일 후까지 신고할 수 있다고 적혀 있습니다 — 즉 신고 가능 기간은 2026년 12월 29일부터 열립니다.",
+ "key_points": [
+  "이민국 1관할(짜엥왓타나)이 발급한 ตม.47 90일 체류신고 영수증.",
+  "2026년 10월 15일(불기 2569) 신고, 다음 신고 기한은 2027년 1월 13일(불기 2570).",
+  "다음 신고 가능 기간: 기한 15일 전 ~ 7일 후.",
+  "성명 MR. YUNG JO, 여권 M12345678, 접수번호 ตม.47/69-045123."
+ ],
+ "risk_level": "action_soon",
+ "risk_reason": "다음 기한은 2027-01-13 — 오늘부터 15일 남았습니다.",
+ "actions": [
+  {
+   "action": "다음 90일 체류신고(ตม.47) 접수하기",
+   "due_date": "2027-01-13",
+   "days_left": 15,
+   "urgency": "planned",
+   "where": "이민국 온라인 전자서비스 또는 이민국 1관할(짜엥왓타나)",
+   "bring": [
+    "여권",
+    "이 ตม.47 영수증",
+    "TM.6 입국 카드(보관 중이면)",
+    "ตม.30 체류지 신고 영수증 또는 임대계약서"
+   ],
+   "if_missed": "90일 신고를 늦게 하면 과태료가 붙을 수 있고, 기한 후 7일 이내 접수는 보통 인정됩니다."
+  },
+  {
+   "action": "이 영수증을 다음 신고 때까지 여권에 보관하기",
+   "due_date": null,
+   "days_left": null,
+   "urgency": "none",
+   "where": null,
+   "bring": [],
+   "if_missed": "공항이나 다음 연장 심사 때 제시를 요구받을 수 있습니다."
+  }
+ ],
+ "dates": [
+  {
+   "raw": "15 ตุลาคม 2569",
+   "ce": "2026-10-15",
+   "meaning": "issue",
+   "source": "word_month",
+   "is_be": true,
+   "be_year": 2569,
+   "original_ce_claim": null,
+   "corrected": false,
+   "note": "불기(B.E. 2569)로 인쇄되어 있어 서기 2026-10-15로 변환했습니다."
+  },
+  {
+   "raw": "13 มกราคม 2570",
+   "ce": "2027-01-13",
+   "meaning": "due",
+   "source": "word_month",
+   "is_be": true,
+   "be_year": 2570,
+   "original_ce_claim": null,
+   "corrected": false,
+   "note": "불기(B.E. 2570)로 인쇄되어 있어 서기 2027-01-13로 변환했습니다."
+  }
+ ],
+ "money": [],
+ "fields": {
+  "holder_or_recipient": "MR. YUNG JO",
+  "id_number": "M12345678",
+  "reference_number": "ตม.47/69-045123",
+  "address": "123/45 Soi Sukhumvit 71, Khlong Tan Nuea, Watthana, Bangkok 10110",
+  "issue_date_raw": "15 ตุลาคม 2569",
+  "due_date_raw": "13 มกราคม 2570",
+  "valid_until_raw": null,
+  "period_start_raw": null,
+  "period_end_raw": null,
+  "total_raw": null
+ },
+ "transcription": "สำนักงานตรวจคนเข้าเมือง\nกองบังคับการตรวจคนเข้าเมือง 1\nใบรับแจ้งการพักอาศัยของคนต่างด้าวในราชอาณาจักรเกินกว่าสามเดือน (ตม.47)\nได้รับแจ้งการพักอาศัยของคนต่างด้าว ตามมาตรา 37(5) แห่งพระราชบัญญัติคนเข้าเมือง พ.ศ. 2522\nชื่อผู้แจ้ง: MR. YUNG JO\nเลขที่หนังสือเดินทาง: M12345678\nสัญชาติ: KOREA\nที่อยู่: 123/45 ซอยสุขุมวิท 71 แขวงคลองตันเหนือ เขตวัฒนา กรุงเทพมหานคร 10110\nวันที่แจ้ง: 15 ตุลาคม 2569\nครบกำหนดแจ้งครั้งต่อไป: 13 มกราคม 2570\nเลขที่รับแจ้ง: ตม.47/69-045123\nหมายเหตุ: ต้องแจ้งครั้งต่อไปภายใน 15 วันก่อนหรือ 7 วันหลังวันครบกำหนด",
+ "uncertainty": [],
+ "verification": {
+  "ran": true,
+  "model": "mock-verifier",
+  "agree": true,
+  "confidence": 0.95,
+  "corrections": [],
+  "missing": [],
+  "notes": [
+   "접수번호와 여권번호가 인쇄된 글자와 일치합니다.",
+   "다음 신고일은 13 มกราคม 2570 = 2027년 1월 13일입니다."
+  ]
+ },
+ "rule_check": {
+  "status": "skipped_no_key",
+  "query": "Thailand 90-day notification of residence TM.47 next report due window online Immigration Bureau",
+  "sources": [],
+  "notes": [],
+  "static_notes": [
+   "ตม.47 90일 체류신고를 마쳤다는 영수증입니다. 다음 신고일은 영수증에 적힌 날짜이며, 이민국 온라인 신고는 보통 그 날짜 기준 15일 전부터 7일 후까지 받습니다.",
+   "신고는 이민국 온라인 서비스, 우편, 또는 주소지를 관할하는 이민국 사무소 방문으로 합니다.",
+   "공항과 다음 연장 심사 때 보여 달라고 할 수 있으니 여권과 함께 보관하세요.",
+   "이민 규정과 수수료는 바뀝니다. 날짜를 확정하기 전에 이민국 공식 페이지에서 확인하세요."
+  ],
+  "error": null
+ },
+ "usage": {
+  "calls": 0,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "estimated_cost_usd": null
+ },
+ "next_due": "2027-01-13",
+ "next_due_days": 15,
+ "warnings": [
+  "mock_mode"
+ ],
+ "today": "2026-12-29",
+ "image_sha256": "0fc4be08794e48f94c2bc2fc7571137bc7c11fd803207208fddfca5b8ed32add"
+}

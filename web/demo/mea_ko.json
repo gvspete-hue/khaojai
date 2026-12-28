@@ -1,0 +1,149 @@
+{
+ "id": "a382d1592aae",
+ "created_at": "2026-12-29T06:31:10+07:00",
+ "language": "ko",
+ "provider": "mock",
+ "models": {
+  "vision": "mock",
+  "text": "mock"
+ },
+ "doc_type": "electricity_bill",
+ "doc_type_label": "전기요금 고지서 (MEA/PEA)",
+ "title_th": "ใบแจ้งค่าไฟฟ้า การไฟฟ้านครหลวง",
+ "issuer": "Metropolitan Electricity Authority (MEA)",
+ "language_mix": "mixed",
+ "confidence": 0.91,
+ "summary": "MEA(방콕 전기청)의 2026년 11월 28일~12월 27일 사용분 전기요금 고지서입니다. 사용량은 412kWh, 총액은 1,284.50밧이며 납부 기한은 2027년 1월 12일(불기 2570년)입니다. 기한이 지나면 연체료가 붙습니다.",
+ "key_points": [
+  "2026년 12월 29일(불기 2569) MEA 발행.",
+  "청구 기간 2026년 11월 28일 ~ 12월 27일, 사용량 412kWh.",
+  "총액 1,284.50밧, 납부 기한 2027년 1월 12일(불기 2570).",
+  "고지서 번호 6901-2345-6789 · 사용자 코드 0201-556677."
+ ],
+ "risk_level": "action_soon",
+ "risk_reason": "다음 기한은 2027-01-12 — 오늘부터 14일 남았습니다.",
+ "actions": [
+  {
+   "action": "전기요금 납부하기",
+   "due_date": "2027-01-12",
+   "days_left": 14,
+   "urgency": "action_soon",
+   "where": "MEA Smart Life 앱, 세븐일레븐, MEA 창구, 또는 태국 은행 앱",
+   "bring": [
+    "이 고지서 — 고지서 번호 6901-2345-6789",
+    "사용자 코드 0201-556677"
+   ],
+   "if_missed": "연체료가 붙고, 오래 납부하지 않으면 전기가 끊길 수 있습니다."
+  }
+ ],
+ "dates": [
+  {
+   "raw": "28 พฤศจิกายน 2569",
+   "ce": "2026-11-28",
+   "meaning": "period_start",
+   "source": "word_month",
+   "is_be": true,
+   "be_year": 2569,
+   "original_ce_claim": null,
+   "corrected": false,
+   "note": "불기(B.E. 2569)로 인쇄되어 있어 서기 2026-11-28로 변환했습니다."
+  },
+  {
+   "raw": "27 ธันวาคม 2569",
+   "ce": "2026-12-27",
+   "meaning": "period_end",
+   "source": "word_month",
+   "is_be": true,
+   "be_year": 2569,
+   "original_ce_claim": null,
+   "corrected": false,
+   "note": "불기(B.E. 2569)로 인쇄되어 있어 서기 2026-12-27로 변환했습니다."
+  },
+  {
+   "raw": "29 ธันวาคม 2569",
+   "ce": "2026-12-29",
+   "meaning": "issue",
+   "source": "word_month",
+   "is_be": true,
+   "be_year": 2569,
+   "original_ce_claim": "2569-12-29",
+   "corrected": true,
+   "note": "첫 판독은 '2569-12-29'이라 했지만, 인쇄된 태국 날짜를 변환하니 2026-12-29입니다."
+  },
+  {
+   "raw": "12 มกราคม 2570",
+   "ce": "2027-01-12",
+   "meaning": "due",
+   "source": "word_month",
+   "is_be": true,
+   "be_year": 2570,
+   "original_ce_claim": null,
+   "corrected": false,
+   "note": "불기(B.E. 2570)로 인쇄되어 있어 서기 2027-01-12로 변환했습니다."
+  }
+ ],
+ "money": [
+  {
+   "label": "Electricity charge, 412 kWh",
+   "amount_thb": 1284.5,
+   "raw": "1,284.50 บาท"
+  }
+ ],
+ "fields": {
+  "holder_or_recipient": "MR. YUNG JO",
+  "id_number": "0201-556677",
+  "reference_number": "6901-2345-6789",
+  "address": "123/45 Soi Sukhumvit 71, Watthana, Bangkok 10110",
+  "issue_date_raw": "29 ธันวาคม 2569",
+  "due_date_raw": "12 มกราคม 2570",
+  "valid_until_raw": null,
+  "period_start_raw": "28 พฤศจิกายน 2569",
+  "period_end_raw": "27 ธันวาคม 2569",
+  "total_raw": "1,284.50 บาท"
+ },
+ "transcription": "การไฟฟ้านครหลวง METROPOLITAN ELECTRICITY AUTHORITY\nใบแจ้งค่าไฟฟ้า / ELECTRICITY BILL\nเลขที่ใบแจ้งหนี้ Invoice No.: 6901-2345-6789\nรหัสผู้ใช้ไฟ CA/Ref No.: 0201-556677\nชื่อผู้ใช้ไฟ: MR. YUNG JO\nสถานที่ใช้ไฟ: 123/45 ซอยสุขุมวิท 71 เขตวัฒนา กรุงเทพมหานคร 10110\nรอบบิล Billing period: 28 พฤศจิกายน 2569 – 27 ธันวาคม 2569\nวันที่ออกใบแจ้งหนี้ Issue date: 29 ธันวาคม 2569\nกำหนดชำระ Due date: 12 มกราคม 2570\nจำนวนหน่วย Units: 412 kWh\nค่าไฟฟ้ารวมทั้งสิ้น Total amount: 1,284.50 บาท\nกรุณาชำระเงินภายในวันที่ 12 มกราคม 2570 หากพ้นกำหนดจะต้องเสียค่าปรับ",
+ "uncertainty": [
+  {
+   "field": "dates.2.ce",
+   "issue": "첫 판독은 '2569-12-29'이라 했지만, 인쇄된 태국 날짜를 변환하니 2026-12-29입니다.",
+   "severity": "info"
+  }
+ ],
+ "verification": {
+  "ran": true,
+  "model": "mock-verifier",
+  "agree": true,
+  "confidence": 0.9,
+  "corrections": [],
+  "missing": [],
+  "notes": [
+   "총액은 412kWh 기준 1,284.50밧으로 읽힙니다.",
+   "발행일은 불기 2569년으로 인쇄되어 있으며 서기로는 2026년 12월 29일입니다."
+  ]
+ },
+ "rule_check": {
+  "status": "skipped_no_key",
+  "query": "MEA electricity bill due date late payment fee disconnection payment channels Thailand",
+  "sources": [],
+  "notes": [],
+  "static_notes": [
+   "고지서에는 청구 금액과 납부 기한이 적혀 있습니다. 기한을 넘기면 보통 연체료가 붙고, 오래 두면 전기가 끊길 수 있습니다.",
+   "MEA/PEA 앱, 세븐일레븐, 해당 기관 창구, 태국 은행 앱에서 낼 수 있습니다 — 영수증을 보관하세요.",
+   "계량기 숫자가 이상하면 납부 전에 고지서에 적힌 번호로 문의하세요."
+  ],
+  "error": null
+ },
+ "usage": {
+  "calls": 0,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "estimated_cost_usd": null
+ },
+ "next_due": "2027-01-12",
+ "next_due_days": 14,
+ "warnings": [
+  "mock_mode"
+ ],
+ "today": "2026-12-29",
+ "image_sha256": "54b95e789dbb4cc423662625e179ff1368ab948a6a4aa9b82289f03aa6224cc4"
+}

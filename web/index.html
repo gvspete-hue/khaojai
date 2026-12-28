@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KhaoJai — Thai paperwork, read and sorted</title>
+  <meta name="description" content="KhaoJai reads a photo of Thai paperwork with NVIDIA Nemotron 3.5 Super VL on Nebius Token Factory, verifies Buddhist-Era dates with a deterministic Thai calendar engine, and turns it into an action plan.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e5f55'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fffdf8' font-family='sans-serif'%3Eใ%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top-strip"></div>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="KhaoJai home">
+      <span class="seal" aria-hidden="true">ใ</span>
+      <span class="brand-text">
+        <span class="brand-name">KhaoJai <span class="brand-th">เข้าใจ</span></span>
+        <span class="brand-tag" id="brandTag">Thai paperwork, read and sorted</span>
+      </span>
+    </a>
+    <div class="top-actions">
+      <span class="mode-badge" id="modeBadge" title="">·</span>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="en" class="active">EN</button>
+        <button type="button" data-lang="ko">한국어</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow" id="eyebrow">THAI DOCUMENT AGENT · NEMOTRON 3.5 SUPER VL ON NEBIUS TOKEN FACTORY</p>
+      <h1 id="heroTitle">Snap a Thai document.<br>Get your next move.</h1>
+      <p class="hero-sub" id="heroSub">A TM.47 receipt, an MEA bill, a school invoice — upload a photo. KhaoJai reads it with NVIDIA Nemotron 3.5 Super VL on Nebius Token Factory, converts the Buddhist-Era dates with a deterministic Thai calendar engine, cross-checks the reading on the same photo, and checks current rules with Tavily. You get a plain-language action card and calendar reminders.</p>
+    </section>
+
+    <section class="workspace">
+      <aside class="input-pane">
+        <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Upload a document photo">
+          <input type="file" id="fileInput" accept="image/png,image/jpeg,image/webp" hidden>
+          <div class="dz-empty" id="dzEmpty">
+            <div class="dz-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="5" width="30" height="38" rx="4"/><path d="M17 15h14M17 22h14M17 29h8"/><circle cx="33" cy="34" r="6" fill="#fffdf8"/><path d="M33 31v6M30 34h6"/></svg>
+            </div>
+            <div class="dz-title" id="dzTitle">Drop a photo, or choose a file</div>
+            <div class="dz-hint" id="dzHint">JPEG · PNG · WebP · up to 8 MB</div>
+          </div>
+          <div class="dz-preview hidden" id="dzPreview">
+            <img id="previewImg" alt="Selected document">
+            <button type="button" class="btn ghost small" id="changeBtn">Change</button>
+          </div>
+          <button type="button" class="btn ghost" id="chooseBtn">Choose photo</button>
+        </div>
+
+        <label class="field">
+          <span class="field-label" id="noteLabel">Add a note (optional)</span>
+          <textarea id="noteInput" rows="2" maxlength="400" placeholder="e.g. My visa expires next week — is this enough?"></textarea>
+        </label>
+
+        <div class="samples">
+          <span class="samples-label" id="sampleLabel">No photo handy? Try a sample:</span>
+          <div class="sample-row">
+            <button type="button" class="chip sample" data-sample="90day"><span class="chip-th">ตม.47</span><span id="sample90day">90-day receipt</span></button>
+            <button type="button" class="chip sample" data-sample="mea"><span class="chip-th">MEA</span><span id="sampleMea">Electricity bill</span></button>
+            <button type="button" class="chip sample" data-sample="school"><span class="chip-th">SHIS</span><span id="sampleSchool">School invoice</span></button>
+          </div>
+        </div>
+
+        <button type="button" class="btn primary big" id="analyzeBtn" disabled>Read this document</button>
+        <p class="hint" id="demoHint"></p>
+      </aside>
+
+      <section class="result-pane" id="resultPane" aria-live="polite">
+        <div class="empty" id="emptyState">
+          <h2 id="emptyTitle">What you get back</h2>
+          <ol class="steps">
+            <li><span class="step-n">1</span><div><b id="empty1t">What it is</b><span id="empty1d">A plain-language summary and the facts printed on the page.</span></div></li>
+            <li><span class="step-n">2</span><div><b id="empty2t">What to do, by when</b><span id="empty2d">Actions with dates converted from the Thai Buddhist Era and checked twice.</span></div></li>
+            <li><span class="step-n">3</span><div><b id="empty3t">Reminders</b><span id="empty3d">One click to add the deadlines to your calendar (.ics) and save it to your desk.</span></div></li>
+          </ol>
+          <p class="empty-foot" id="emptyFoot">Nothing you upload is stored on the server. Your desk lives in this browser only.</p>
+        </div>
+
+        <div class="loading hidden" id="loadingState">
+          <div class="spinner" aria-hidden="true"></div>
+          <div class="loading-text" id="loadingText">Reading your document…</div>
+          <ol class="loading-steps" id="loadingSteps"></ol>
+        </div>
+
+        <div class="error-box hidden" id="errorBox"></div>
+
+        <article class="result hidden" id="resultCard"></article>
+      </section>
+    </section>
+
+    <section class="desk" id="deskSection">
+      <div class="desk-head">
+        <div>
+          <h2 id="deskTitle">My desk</h2>
+          <p class="hint" id="deskHint">Documents you keep here stay in this browser (localStorage).</p>
+        </div>
+        <button type="button" class="btn ghost small" id="downloadAllBtn" disabled>Download all reminders (.ics)</button>
+      </div>
+      <div class="desk-list" id="deskList"></div>
+    </section>
+
+    <section class="how">
+      <h2 id="howTitle">How KhaoJai works</h2>
+      <div class="how-grid">
+        <div class="how-card">
+          <div class="how-n">01</div>
+          <h3 id="how1t">Vision on Nebius Token Factory</h3>
+          <p id="how1d">The photo goes straight to nvidia/Nemotron-3.5-Super-VL through the Nebius Token Factory API — no third-party router — and comes back as strict JSON: document type, transcription, dates, amounts, actions.</p>
+        </div>
+        <div class="how-card">
+          <div class="how-n">02</div>
+          <h3 id="how2t">Dates checked by code, twice</h3>
+          <p id="how2d">Thai documents are dated in the Buddhist Era (B.E. 2569 = 2026). A deterministic Thai calendar engine converts every printed date and overrules the model when they disagree. Then a verification pass re-reads the same photo and any corrections are applied.</p>
+        </div>
+        <div class="how-card">
+          <div class="how-n">03</div>
+          <h3 id="how3t">Current rules, sourced</h3>
+          <p id="how3d">For known document types KhaoJai queries Tavily within the issuing authority's domain (immigration.go.th, mea.or.th, …) and writes short notes citing only the pages it retrieved. Deadlines become .ics calendar reminders.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p id="footerNote">KhaoJai is a reading aid, not legal advice. Always confirm dates and fees with the issuing office.</p>
+    <p class="footer-credit" id="footerCredit">Powered by Nebius Token Factory (nvidia/Nemotron-3.5-Super-VL) · Tavily · an open-source MIT project.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

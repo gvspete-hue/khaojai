@@ -1,0 +1,149 @@
+{
+ "id": "9d00216427d3",
+ "created_at": "2026-12-29T06:31:10+07:00",
+ "language": "en",
+ "provider": "mock",
+ "models": {
+  "vision": "mock",
+  "text": "mock"
+ },
+ "doc_type": "electricity_bill",
+ "doc_type_label": "Electricity bill (MEA/PEA)",
+ "title_th": "ใบแจ้งค่าไฟฟ้า การไฟฟ้านครหลวง",
+ "issuer": "Metropolitan Electricity Authority (MEA)",
+ "language_mix": "mixed",
+ "confidence": 0.91,
+ "summary": "An MEA (Bangkok) electricity bill for the 28 November – 27 December 2026 billing period, 412 kWh used. The total is 1,284.50 THB and it is due on 12 January 2027 (B.E. 2570). Paying after the due date adds a late-payment charge.",
+ "key_points": [
+  "Issued 29 December 2026 (B.E. 2569) by the Metropolitan Electricity Authority.",
+  "Billing period 28 Nov – 27 Dec 2026; 412 kWh used.",
+  "Total 1,284.50 THB, due 12 January 2027 (B.E. 2570).",
+  "Invoice 6901-2345-6789 · user code 0201-556677."
+ ],
+ "risk_level": "action_soon",
+ "risk_reason": "The next deadline is 2027-01-12 — 14 day(s) from today.",
+ "actions": [
+  {
+   "action": "Pay the electricity bill",
+   "due_date": "2027-01-12",
+   "days_left": 14,
+   "urgency": "action_soon",
+   "where": "MEA Smart Life app, 7-Eleven, an MEA counter, or a Thai bank app",
+   "bring": [
+    "This bill — invoice no. 6901-2345-6789",
+    "User code 0201-556677"
+   ],
+   "if_missed": "A late-payment charge is added, and power can be disconnected if the bill stays unpaid."
+  }
+ ],
+ "dates": [
+  {
+   "raw": "28 พฤศจิกายน 2569",
+   "ce": "2026-11-28",
+   "meaning": "period_start",
+   "source": "word_month",
+   "is_be": true,
+   "be_year": 2569,
+   "original_ce_claim": null,
+   "corrected": false,
+   "note": "Printed in the Buddhist Era (B.E. 2569) and converted to 2026-11-28."
+  },
+  {
+   "raw": "27 ธันวาคม 2569",
+   "ce": "2026-12-27",
+   "meaning": "period_end",
+   "source": "word_month",
+   "is_be": true,
+   "be_year": 2569,
+   "original_ce_claim": null,
+   "corrected": false,
+   "note": "Printed in the Buddhist Era (B.E. 2569) and converted to 2026-12-27."
+  },
+  {
+   "raw": "29 ธันวาคม 2569",
+   "ce": "2026-12-29",
+   "meaning": "issue",
+   "source": "word_month",
+   "is_be": true,
+   "be_year": 2569,
+   "original_ce_claim": "2569-12-29",
+   "corrected": true,
+   "note": "The first reading said '2569-12-29'; after converting the printed Thai date the date is 2026-12-29."
+  },
+  {
+   "raw": "12 มกราคม 2570",
+   "ce": "2027-01-12",
+   "meaning": "due",
+   "source": "word_month",
+   "is_be": true,
+   "be_year": 2570,
+   "original_ce_claim": null,
+   "corrected": false,
+   "note": "Printed in the Buddhist Era (B.E. 2570) and converted to 2027-01-12."
+  }
+ ],
+ "money": [
+  {
+   "label": "Electricity charge, 412 kWh",
+   "amount_thb": 1284.5,
+   "raw": "1,284.50 บาท"
+  }
+ ],
+ "fields": {
+  "holder_or_recipient": "MR. YUNG JO",
+  "id_number": "0201-556677",
+  "reference_number": "6901-2345-6789",
+  "address": "123/45 Soi Sukhumvit 71, Watthana, Bangkok 10110",
+  "issue_date_raw": "29 ธันวาคม 2569",
+  "due_date_raw": "12 มกราคม 2570",
+  "valid_until_raw": null,
+  "period_start_raw": "28 พฤศจิกายน 2569",
+  "period_end_raw": "27 ธันวาคม 2569",
+  "total_raw": "1,284.50 บาท"
+ },
+ "transcription": "การไฟฟ้านครหลวง METROPOLITAN ELECTRICITY AUTHORITY\nใบแจ้งค่าไฟฟ้า / ELECTRICITY BILL\nเลขที่ใบแจ้งหนี้ Invoice No.: 6901-2345-6789\nรหัสผู้ใช้ไฟ CA/Ref No.: 0201-556677\nชื่อผู้ใช้ไฟ: MR. YUNG JO\nสถานที่ใช้ไฟ: 123/45 ซอยสุขุมวิท 71 เขตวัฒนา กรุงเทพมหานคร 10110\nรอบบิล Billing period: 28 พฤศจิกายน 2569 – 27 ธันวาคม 2569\nวันที่ออกใบแจ้งหนี้ Issue date: 29 ธันวาคม 2569\nกำหนดชำระ Due date: 12 มกราคม 2570\nจำนวนหน่วย Units: 412 kWh\nค่าไฟฟ้ารวมทั้งสิ้น Total amount: 1,284.50 บาท\nกรุณาชำระเงินภายในวันที่ 12 มกราคม 2570 หากพ้นกำหนดจะต้องเสียค่าปรับ",
+ "uncertainty": [
+  {
+   "field": "dates.2.ce",
+   "issue": "The first reading said '2569-12-29'; after converting the printed Thai date the date is 2026-12-29.",
+   "severity": "info"
+  }
+ ],
+ "verification": {
+  "ran": true,
+  "model": "mock-verifier",
+  "agree": true,
+  "confidence": 0.9,
+  "corrections": [],
+  "missing": [],
+  "notes": [
+   "The total reads 1,284.50 บาท for 412 units.",
+   "The issue date is printed in the Buddhist Era (2569); it is 29 December 2026 in the Gregorian calendar."
+  ]
+ },
+ "rule_check": {
+  "status": "skipped_no_key",
+  "query": "MEA electricity bill due date late payment fee disconnection payment channels Thailand",
+  "sources": [],
+  "notes": [],
+  "static_notes": [
+   "The bill states the amount and the payment due date. Paying after the due date usually adds a late fee and can eventually lead to disconnection.",
+   "Payment is usually possible through the MEA/PEA app, 7-Eleven, the authority's counter, or a Thai bank app — keep the receipt.",
+   "If the meter reading looks wrong, contact the number printed on the bill before paying."
+  ],
+  "error": null
+ },
+ "usage": {
+  "calls": 0,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "estimated_cost_usd": null
+ },
+ "next_due": "2027-01-12",
+ "next_due_days": 14,
+ "warnings": [
+  "mock_mode"
+ ],
+ "today": "2026-12-29",
+ "image_sha256": "54b95e789dbb4cc423662625e179ff1368ab948a6a4aa9b82289f03aa6224cc4"
+}
