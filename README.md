@@ -179,4 +179,4 @@ Still needs 조융 님:
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Noto Sans Thai (OFL 1.1) is bundled under `web/fonts/`.
+MIT — see [LICENSE](LICENSE). Noto Sans Thai (OFL 1.1) is bundled under `web/fonts/` — see `web/fonts/THIRD_PARTY_NOTICES.md`.
