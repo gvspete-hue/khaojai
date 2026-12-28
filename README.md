@@ -4,6 +4,9 @@
 
 KhaoJai turns a photo of Thai paperwork into an action plan: what the document is, what you must do, and **by when** — with the deadline already on your calendar.
 
+- **Repository**: <https://github.com/gvspete-hue/khaojai> (MIT)
+- **Live preview (no keys, offline demo)**: <https://gvspete-hue.github.io/khaojai/> — click a sample chip; precomputed analyses load through the same UI. The FastAPI app below is the full, live version.
+
 - **Vision**: `nvidia/Nemotron-3.5-Super-VL` on **Nebius Token Factory** (called directly, no third-party router)
 - **Deterministic half**: a Thai calendar engine converts Buddhist-Era dates (พ.ศ. / B.E.) to the Gregorian calendar and overrules the model when they disagree
 - **Verification**: the same photo is read a second time; corrections are applied by JSON path
@@ -51,6 +54,8 @@ cp .env.example .env        # optional for demo mode
 uvicorn app.main:app --port 8000
 # open http://127.0.0.1:8000/  (redirects to /web/)
 ```
+
+Want a look first? The GitHub Pages copy at <https://gvspete-hue.github.io/khaojai/> serves the same UI in offline preview mode with precomputed sample results (no backend, no keys).
 
 ### Two modes
 
@@ -165,6 +170,7 @@ projects/khaojai/
 Done in this repository:
 - [x] Working project that calls Nebius Token Factory directly (`nvidia/Nemotron-3.5-Super-VL`)
 - [x] Public repo with MIT `LICENSE` at root, README with setup and run instructions
+- [x] Hosted offline preview on GitHub Pages (<https://gvspete-hue.github.io/khaojai/>)
 - [x] Sample inputs + screenshots + evaluation-ready mock mode (no keys needed to see it work)
 - [x] Video script (`VIDEO_SCRIPT.md`) and Devpost copy (`SUBMISSION.md`)
 - [x] Rules & eligibility research (`docs/RULES_RESEARCH.md`)
@@ -172,10 +178,9 @@ Done in this repository:
 Still needs 조융 님:
 - [ ] Sign up for the **Nebius Builder Program** (`https://dev.nebius.com/builders`, free, up to 2 business days) and create a **Token Factory API key** (`https://tokenfactory.nebius.com`) — $25 Token Factory + $25 AI Cloud + $25 Tavily credits
 - [ ] Optional: sign up for Tavily (`https://app.tavily.com`) and redeem the $25 credit
-- [ ] Push this folder to a public GitHub repo (e.g. `gvspete-hue/khaojai`) with About → license MIT
 - [ ] Record and upload the ≤3-minute YouTube demo following `VIDEO_SCRIPT.md`
 - [ ] Create the Devpost submission, paste from `SUBMISSION.md`, select partner tools **NVIDIA** and **Tavily**, answer the feedback questions (deadline 2027-03-11 12:00 PST)
-- [ ] Optional: host it (any container host) for a clickable URL; local run instructions already satisfy the rules
+- [ ] Optional: host the FastAPI app live with the Nebius key (any container host) for a clickable live URL; local run instructions and the offline Pages preview already satisfy the rules
 
 ## License
 

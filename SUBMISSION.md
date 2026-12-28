@@ -6,10 +6,10 @@ Deadline: **2027-03-11 12:00 PST** (2027-03-12 05:00 KST). Fill the placeholders
 |---|---|
 | Project name | **KhaoJai** — Thai paperwork, read and sorted |
 | Elevator pitch (≤200 chars) | Upload a photo of Thai paperwork. Nemotron 3.5 Super VL on Nebius Token Factory reads it, a Thai calendar engine verifies the Buddhist-Era dates, and Tavily checks the current rules — you get an action plan and .ics reminders. |
-| Repository | `https://github.com/gvspete-hue/khaojai` *(to create)* |
-| License | MIT (`LICENSE` at root) |
+| Repository | `https://github.com/gvspete-hue/khaojai` (public, MIT) |
+| License | MIT (`LICENSE` at root, detected in GitHub About) |
 | Demo video | `(YouTube URL — public, ≤3:00)` |
-| Hosted URL | optional — `uvicorn app.main:app` local run is the primary path; if hosted, paste the URL |
+| Hosted URL | offline preview (no keys): `https://gvspete-hue.github.io/khaojai/` — sample chips load precomputed analyses. Live app: `uvicorn app.main:app` with `NEBIUS_API_KEY` (local run is accepted for local projects; paste a hosted live URL here if deployed) |
 | Built with | Python, FastAPI, httpx, pydantic, vanilla JavaScript, Nebius Token Factory, NVIDIA Nemotron 3.5 Super VL, Tavily |
 | Partner tools selected | **NVIDIA** (Nemotron 3.5 Super VL), **Tavily** |
 
@@ -85,6 +85,10 @@ A chat assistant will happily summarize the page — and be confidently off by a
 ---
 
 ## How to test it (for judges)
+
+**Option 0 — click it online (no install, no keys)**
+
+Open <https://gvspete-hue.github.io/khaojai/> and press a sample chip (ตม.47 90-day receipt / MEA Electricity bill / SHIS School invoice). This offline preview loads precomputed analyses produced by the same pipeline; it is labelled "Offline preview".
 
 **Option A — no keys (demo mode, 1 minute)**
 
